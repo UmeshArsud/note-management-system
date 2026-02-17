@@ -1,0 +1,4 @@
+33593|Java Main Method|public static void main(String[] args) is the entry point. public = access anywhere, static = no object needed, void = no return value.|2026-02-17 20:00
+48547|Python Variables|Python is dynamically typed. You don't need to declare types. Example: x = 10 (int), name = "John" (str). Use print(f"Hello {name}") for formatting.|2026-02-17 20:00
+76524|Enter choice:|Use 'const' for values that won't change. Use 'let' for values that will reassign. Avoid 'var' because it has function scope, not block scope.|2026-02-17 20:01
+89566|HTML Boilerplate|Every file needs <!DOCTYPE html>, <html>, <head> for metadata, and <body> for visible content. Use tags like <h1> for headers.|2026-02-17 20:01
